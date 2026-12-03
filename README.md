@@ -5,15 +5,18 @@
      width="280"
      align="right"
      alt="Ilustração da desenvolvedora">
-  🎓 Graduada em Sistemas de Informação pela Universidade Cidade de São Paulo.
-  
-  🚀 Foco Atual: Análise de Dados.
-      
-  💡 Interesse de Estudo: LLMs, RAG, Deep Learning, Visão Computacional e Blockchain.
+🎓 Graduada em <b>Sistemas de Informação</b> pela Universidade Cidade de São Paulo.<br></br>
 
-  <br></br>
-  <br></br>
-  <br></br>
+📊 Tenho interesse em <b>Análise de Dados e tecnologia aplicada à resolução de problemas</b>, buscando transformar informações e processos em soluções mais eficientes.
+
+🐍 Tenho experiência com <b>Python, consumo de APIs REST, manipulação de JSON e automação de processos</b>. Também desenvolvo projetos pessoais envolvendo integração de ferramentas, tratamento de dados e experimentação com novas tecnologias.
+
+🔬 Atualmente, exploro <b>Visão Computacional com OpenCV e MediaPipe</b>, além de estudar aplicações de Inteligência Artificial, LLMs, RAG e Deep Learning.
+
+💡 Sou curiosa por natureza, gosto de aprender coisas novas, colocar o conhecimento em prática e compartilhar o que aprendo. Acredito que trocar experiências é uma das melhores formas de evoluir junto com outras pessoas.
+
+🚀 Gosto de aprender construindo: testar ideias, investigar problemas e desenvolver soluções que possam ser aplicadas na prática.
+
   <br></br>
 
 <h2>Tech Stack</h2>
