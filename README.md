@@ -42,6 +42,7 @@
   * **Destaque:** Um dos 10 projetos premiados no sprint focado em privacidade na *mainnet* da Solana, integrando soluções como Cloak/Zcash durante o ciclo do Hackathon Colosseum.
 
 ## 📌 Repositórios em destaque:
+* **[Radar de Vagas Tech](https://github.com/tauanebraz/radar-de-vagas-tech.git)**
 * **[Cartão Aniversário](https://github.com/tauanebraz/cartao_aniversario)**
 * **[Guia de Boas Práticas](https://github.com/tauanebraz/Guia-de-boas-praticas)**
 
