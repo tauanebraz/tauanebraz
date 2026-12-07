@@ -23,6 +23,8 @@
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,html,mysql,git,github,docker,vscode&perline=10" alt="Tech stack" />
+  <img src="https://raw.githubusercontent.com/opencv/opencv/5.x/doc/opencv-logo.png" height="48" alt="OpenCV"/>
+  <img src="https://cdn.simpleicons.org/n8n/EA4B71" height="48" alt="n8n"/>
 </p>
 
 ## Certifications and Course
